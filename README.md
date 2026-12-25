@@ -39,6 +39,8 @@ The binary reads the whole file into memory, then sends the bytes to one of two 
 
 Both functions return a `u32`. The CLI formats the result as eight lowercase hexadecimal digits so leading zeroes are visible.
 
+The output format is intentionally simple: one line per file, with two spaces between fields.
+
 ## Options
 
 - `<file>`: input path. Exactly one file is accepted.
